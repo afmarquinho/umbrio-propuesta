@@ -1,0 +1,35 @@
+.characterContainer {
+    background-image: url('/personajes_fondo.webp');
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.9); /* capa oscura */
+    background-blend-mode: multiply; /* mezcla la imagen con el color */
+
+}
+
+.clippy1 {
+    clip-path: polygon(0 0, 100% 0, 78% 100%, 0% 100%);
+
+}
+
+.characterImage1 {
+    background-image: url('/espanto.webp');
+    background-size: cover;
+    background-position: top;
+}
+.characterImage2 {
+    background-image: url('/noah.webp');
+    background-size: cover;
+    background-position: top;
+}
+.characterImage3 {
+    background-image: url('/simon.webp');
+    background-size: cover;
+    background-position: top;
+}
+.characterImage4 {
+    background-image: url('/espectro.webp');
+    background-size: cover;
+    background-position: top;
+}
+

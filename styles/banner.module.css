@@ -1,0 +1,56 @@
+@keyframes moveFogFade {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0; /* empieza desvanecida a la izquierda */
+  }
+  25% {
+    transform: translateX(0);
+    opacity: 0.7; /* aparece en el centro */
+  }
+  50% {
+    transform: translateX(50px);
+    opacity: 0.3; /* se desvanece al ir a la derecha */
+  }
+  75% {
+    transform: translateX(0);
+    opacity: 0.7; /* reaparece al volver al centro */
+  }
+  100% {
+    transform: translateX(-50px);
+    opacity: 0; /* termina desvanecida a la izquierda */
+  }
+}
+
+.fogAnimation {
+  animation: moveFogFade 15s ease-in-out infinite;
+}
+
+
+@keyframes floatSpecter {
+  0% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform:  translateX(-50%) translateY(10px);
+  }
+  100% {
+    transform:  translateX(-50%) translateY(0);
+  }
+}
+
+
+.specterAnimation {
+  animation: floatSpecter 6s ease-in-out infinite;
+}
+
+/* efectos para la neblina central del texto */
+
+@keyframes fogFloat {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+.fogFloat {
+  animation: fogFloat 12s ease-in-out infinite;
+}
+
